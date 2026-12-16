@@ -1,0 +1,14 @@
+block,query,retrieved,non_research_records,excluded_off_topic,admitted_to_abstract_screening,unique_dois_admitted,already_cited_in_the_paper,not_cited_in_the_paper
+B01,artificial intelligence in vivo computation living brain tissue,50,1,47,2,2,0,2
+B02,brain organoid transplantation computational substrate,50,12,30,8,8,0,8
+B03,writing synaptic weights,50,18,22,10,10,0,10
+B04,information rate of synaptic plasticity bits,50,18,28,4,4,0,4
+B05,in situ learning neural implant,50,5,39,6,6,0,6
+B06,genomic bottleneck neural network,50,7,42,1,1,0,1
+B07,power thermal budget intracranial implant,50,4,46,0,0,0,0
+B08,in vivo biological network computing,50,0,48,2,2,0,2
+B09,organoid intelligence biocomputing,50,13,12,25,25,1,24
+B10,graft host circuit integration,50,9,39,2,2,0,2
+B11,teaching bandwidth,50,5,45,0,0,0,0
+B12,reservoir computing living neurons,50,0,46,4,4,0,4
+all,twelve blocks,600,92,444,64,64,1,63

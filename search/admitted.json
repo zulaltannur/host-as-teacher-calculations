@@ -1,0 +1,24 @@
+{
+  "_note": "Ranks admitted at title screening, per query block, from crossref_retrieved.csv. Screened on 16 December 2026 by reading every retrieved title.",
+  "_rules": {
+    "non_research_record": "Editorial boards, tables of contents, publisher's notes, peer-review reports, decision letters, editor's evaluations, reviewer comments, author responses, Faculty Opinions recommendations, journal front matter, dictionary and encyclopedia entries, drug monographs, and conference-volume titles carrying no research content.",
+    "off_topic": "A research record whose title shows the query matched words rather than the concept sought.",
+    "admitted": "A research record whose title bears on the block's concept; passed to abstract screening."
+  },
+  "non_research": {"B01": 1, "B02": 12, "B03": 18, "B04": 18, "B05": 5, "B06": 7,
+                   "B07": 4, "B08": 0, "B09": 13, "B10": 9, "B11": 5, "B12": 0},
+  "admitted": {
+    "B01": [6, 19],
+    "B02": [2, 13, 14, 18, 21, 24, 34, 49],
+    "B03": [2, 11, 19, 22, 23, 33, 39, 43, 45, 50],
+    "B04": [5, 19, 27, 36],
+    "B05": [2, 22, 23, 27, 35, 48],
+    "B06": [26],
+    "B07": [],
+    "B08": [1, 4],
+    "B09": [1, 2, 3, 4, 5, 7, 8, 9, 10, 13, 14, 17, 18, 19, 20, 21, 22, 23, 25, 26, 29, 30, 34, 43, 50],
+    "B10": [1, 4],
+    "B11": [],
+    "B12": [10, 14, 29, 39]
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "_note": "Single source for every parameter entering the paper's numbered expressions. 'source' records where the value comes from; 'status' is measured, assumed, stoichiometric or derived.",
+  "synapse_count_neocortex": {
+    "symbol": "N",
+    "value": 164000000000000.0,
+    "unit": "synapses",
+    "status": "measured",
+    "source": "Tang et al. 2001, doi:10.1002/syn.1083 (mean of five young male brains)",
+    "cv_between_subjects": 0.17
+  },
+  "neocortical_grey_volume": {
+    "symbol": "V",
+    "value": 300.0,
+    "unit": "cm^3",
+    "status": "assumed",
+    "source": "working value, Section 6; varied to 450 and 577 in the appendix"
+  },
+  "bits_per_synapse": {
+    "symbol": "b",
+    "value": 4.1,
+    "unit": "bit",
+    "status": "measured",
+    "source": "Bartol et al. 2015, doi:10.7554/eLife.10778"
+  },
+  "model_size": {
+    "symbol": "M",
+    "value": 1000000000000.0,
+    "unit": "bit",
+    "status": "assumed",
+    "source": "order-of-magnitude figure, Section 6"
+  },
+  "writing_window": {
+    "symbol": "T",
+    "value": 31500000.0,
+    "unit": "s",
+    "status": "assumed",
+    "source": "one year, Section 6"
+  },
+  "durable_writing_rate": {
+    "symbol": "L",
+    "value": 2.0,
+    "unit": "bit/s",
+    "status": "empirical estimate",
+    "source": "Landauer 1986, doi:10.1207/s15516709cog1004_4 (behavioural proxy)"
+  },
+  "resting_brain_power": {
+    "symbol": "P",
+    "value": 20.0,
+    "unit": "W",
+    "status": "measured",
+    "source": "standard figure for whole-brain resting metabolism"
+  },
+  "neocortical_power_share": {
+    "symbol": "f",
+    "value": 0.44,
+    "unit": "dimensionless",
+    "status": "measured",
+    "source": "Lennie 2003, doi:10.1016/S0960-9822(03)00135-0"
+  },
+  "thermal_slope": {
+    "symbol": "k",
+    "value": 0.029,
+    "unit": "degC/mW",
+    "status": "assumed",
+    "source": "Section 9; one-degree limit applied in expression (11)"
+  },
+  "oxygen_diffusion_coefficient": {
+    "symbol": "Do",
+    "value": 2e-09,
+    "unit": "m^2/s",
+    "status": "assumed",
+    "source": "2.0e-5 cm^2/s; appendix range 1.5e-9 to 2.5e-9"
+  },
+  "oxygen_solubility": {
+    "symbol": "alpha",
+    "value": 0.0013,
+    "unit": "mol m^-3 mmHg^-1",
+    "status": "assumed",
+    "source": "1.3 uM/mmHg; varied +/-20 per cent in the four-parameter band"
+  },
+  "surface_oxygen_tension": {
+    "symbol": "pO2",
+    "value": 40.0,
+    "unit": "mmHg",
+    "status": "assumed",
+    "source": "appendix range 30 to 50"
+  },
+  "energy_per_mole_oxygen": {
+    "symbol": "E_O2",
+    "value": 478000.0,
+    "unit": "J/mol",
+    "status": "stoichiometric",
+    "source": "complete oxidation of glucose"
+  },
+  "measured_immature_consumption": {
+    "symbol": "CMRO2_imm",
+    "value": 38.3,
+    "sd": 17.7,
+    "unit": "umol per 100 g per min",
+    "status": "measured",
+    "source": "immature tissue; spread is one inter-subject standard deviation"
+  },
+  "tissue_density": {
+    "symbol": "rho",
+    "value": 1040.0,
+    "unit": "kg/m^3",
+    "status": "implied",
+    "source": "NOT STATED IN THE PAPER. This is the value implied by the paper's own reported figures: it is the density for which the measured rate 38.3 umol/100 g/min reproduces the paper's limiting rim of 177 micrometres. Recorded here so the conversion is reproducible."
+  },
+  "shell_thickness": {
+    "symbol": "t_shell",
+    "value": 0.1,
+    "unit": "mm",
+    "status": "assumed",
+    "source": "Section 8"
+  },
+  "graft_host_share": {
+    "symbol": "phi",
+    "min": 0.01,
+    "max": 0.1,
+    "unit": "fraction",
+    "status": "assumed",
+    "source": "Section 8; not measured"
+  },
+  "sensitivity_ranges": {
+    "_note": "Ranges over which the appendix varies the thirteen governing values. The rim bands of Section 12 are computed with these varied together, not one at a time.",
+    "oxygen_diffusion_coefficient": {
+      "min": 1.5e-09,
+      "max": 2.5e-09,
+      "unit": "m^2/s"
+    },
+    "surface_oxygen_tension": {
+      "min": 30.0,
+      "max": 50.0,
+      "unit": "mmHg"
+    },
+    "oxygen_solubility_fraction": {
+      "min": 0.8,
+      "max": 1.2,
+      "unit": "multiplier on alpha, +/-20 per cent"
+    },
+    "measured_immature_consumption": {
+      "min": 20.6,
+      "max": 56.0,
+      "unit": "umol per 100 g per min, one SD either side of 38.3"
+    },
+    "synapse_density_measured": {
+      "min": 546700000.0,
+      "max": 1290000000.0,
+      "unit": "mm^-3, derived value to the high end of direct measurement"
+    },
+    "bits_per_synapse": {
+      "min": 4.1,
+      "max": 4.59,
+      "unit": "bit"
+    },
+    "neocortical_grey_volume": {
+      "values": [
+        300.0,
+        450.0,
+        577.0
+      ],
+      "unit": "cm^3"
+    }
+  }
+}
