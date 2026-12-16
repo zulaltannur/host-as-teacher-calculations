@@ -1,0 +1,24 @@
+{
+  "upload_type": "software",
+  "title": "Calculations for \"The host as teacher: in vivo training of artificial intelligence in the human brain\"",
+  "description": "<p>Reproducible computations behind the paper <em>The host as teacher: in vivo training of artificial intelligence in the human brain</em>.</p><p>Every parameter is held in one file with its source and status. One script recomputes each numbered expression of the paper and checks it at the precision the paper prints; a second computes the refutation bands of Section 12 and the margin of Section 10 with the governing values varied jointly rather than one at a time. A third records the screening counts for the twelve Crossref query blocks behind the literature map, with the retrieved records, the title-screening decisions and the rules applied.</p><p>Python 3.8 or later, no dependencies beyond the standard library.</p>",
+  "creators": [
+    {
+      "name": "Tannur, Zülal",
+      "orcid": "0009-0002-0695-764X",
+      "affiliation": "Department of Neuroscience and Cognitive Science, The University of Arizona, Tucson, Arizona, USA"
+    }
+  ],
+  "license": "mit-license",
+  "access_right": "open",
+  "keywords": [
+    "teaching bandwidth",
+    "neural graft",
+    "synaptic plasticity",
+    "brain organoid",
+    "oxygen diffusion",
+    "computational neuroscience",
+    "reproducibility"
+  ],
+  "language": "eng"
+}
